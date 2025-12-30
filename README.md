@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Sunil Jagatap
 
-<!--
-**suniljagatap15/suniljagatap15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Front-End Developer | React.js | TypeScript | SaaS UI Engineer  
+📍 Belagavi, Karnataka, India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+I am a Front-End Developer with hands-on experience in building responsive, scalable, and user-centric web applications.  
+Currently working at **JGTECH** where I build modern UI solutions using React.js and TypeScript.
+
+---
+
+## 🛠️ Tech Stack
+- HTML5, CSS3, JavaScript (ES6+)
+- React.js, TypeScript
+- REST API Integration
+- Responsive UI Design
+- Git, GitHub, VS Code
+
+---
+
+## 📌 Featured Project – Daily Task Tracker Web App
+
+A full-featured Work Diary / Productivity SaaS application.
+
+### 🔥 Features
+- User Authentication & Secure Login  
+- Create, Update, Delete Daily Tasks  
+- Profile Management  
+- Search & Calendar Based Filtering  
+- Dark Mode  
+- Responsive Design  
+- Modular Component Architecture  
+
+### ⚙️ Tech Used
+React.js, JavaScript, HTML5, CSS3, REST APIs
+
+🔗 GitHub Repo: https://github.com/suniljagatap15  
+🌐 Live Demo: *(Add after deployment)*
+
+---
+
+## 📫 Contact Me
+- Email: suniljagatap2002@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/sunil-jagatap-10b816266  
